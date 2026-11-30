@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-30T00:50:21.121859+00:00",
+  "updated_at": "2026-11-30T09:33:31.033214+00:00",
   "budgivningar": [
+    {
+      "adress": "Oshögavägen 180",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51075834.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1644362"
+    },
     {
       "adress": "Koristgatan 6",
       "omrade": "",

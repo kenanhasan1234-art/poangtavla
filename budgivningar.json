@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:34:08.954207+00:00",
+  "updated_at": "2026-12-02T09:27:42.948557+00:00",
   "budgivningar": [
     {
       "adress": "Oshögavägen 180",
@@ -7,13 +7,6 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/51075834.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1644362"
-    },
-    {
-      "adress": "Koristgatan 6",
-      "omrade": "",
-      "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/50223358.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2688599"
     },
     {
       "adress": "Bullerbygatan 93",
@@ -49,6 +42,13 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/50889601.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3575017"
+    },
+    {
+      "adress": "Vimmerbyvägen 3",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51036575.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3601409"
     }
   ]
 }

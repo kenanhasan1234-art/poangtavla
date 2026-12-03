@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-02T09:27:42.948557+00:00",
+  "updated_at": "2026-12-03T11:58:09.140306+00:00",
   "budgivningar": [
-    {
-      "adress": "Oshögavägen 180",
-      "omrade": "",
-      "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/51075834.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1644362"
-    },
     {
       "adress": "Bullerbygatan 93",
       "omrade": "",
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/49609577.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2831015"
+    },
+    {
+      "adress": "Sölvesborgsgatan 10",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/50811428.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3259716"
     },
     {
       "adress": "Clematisgatan 8",
@@ -26,7 +26,7 @@
       "adress": "Odonvidegatan 18b",
       "omrade": "",
       "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/50981602.jpg",
+      "bild": "https://media.fastighetsbyran.se/50981565.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3558329"
     },
     {

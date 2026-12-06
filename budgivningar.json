@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:56:39.233058+00:00",
+  "updated_at": "2026-12-06T20:09:59.089146+00:00",
   "budgivningar": [
     {
       "adress": "Bullerbygatan 93",
@@ -7,6 +7,13 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/49609577.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2831015"
+    },
+    {
+      "adress": "Nobelvägen 117G",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/47694420.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3055617"
     },
     {
       "adress": "Sölvesborgsgatan 10",
@@ -30,11 +37,11 @@
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3561114"
     },
     {
-      "adress": "Killian Zollsgatan 7 B",
+      "adress": "Duvhöksgatan 4 B",
       "omrade": "",
       "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/51075880.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3597603"
+      "bild": "https://media.fastighetsbyran.se/51223060.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3607685"
     }
   ]
 }

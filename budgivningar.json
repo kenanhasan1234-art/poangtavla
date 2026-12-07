@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:53:02.233995+00:00",
+  "updated_at": "2026-12-07T11:08:04.070735+00:00",
   "budgivningar": [
     {
       "adress": "Bullerbygatan 93",
@@ -35,6 +35,20 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/50518906.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3561114"
+    },
+    {
+      "adress": "Kapellplan 5",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51135535.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3597875"
+    },
+    {
+      "adress": "Vresrosgatan 4",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/50995557.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3599642"
     },
     {
       "adress": "Duvhöksgatan 4 B",

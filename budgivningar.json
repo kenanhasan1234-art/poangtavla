@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:08:04.070735+00:00",
+  "updated_at": "2026-12-08T00:32:25.942673+00:00",
   "budgivningar": [
     {
       "adress": "Bullerbygatan 93",
@@ -30,6 +30,13 @@
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3279985"
     },
     {
+      "adress": "Serenadgatan 24",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51156296.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3458030"
+    },
+    {
       "adress": "Von lingens väg 41",
       "omrade": "",
       "aktuelltBud": "",
@@ -56,6 +63,13 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/51223060.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3607685"
+    },
+    {
+      "adress": "Kiviksgatan 9B",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51198157.png",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3614107"
     }
   ]
 }

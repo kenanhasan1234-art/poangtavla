@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:55:40.360076+00:00",
+  "updated_at": "2026-12-11T20:33:54.033531+00:00",
   "budgivningar": [
-    {
-      "adress": "Bullerbygatan 93",
-      "omrade": "",
-      "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/49609577.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2831015"
-    },
     {
       "adress": "Sölvesborgsgatan 10",
       "omrade": "",
@@ -35,20 +28,6 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/50518906.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3561114"
-    },
-    {
-      "adress": "Duvhöksgatan 4 B",
-      "omrade": "",
-      "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/51223060.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3607685"
-    },
-    {
-      "adress": "Kollegiegatan 3A",
-      "omrade": "",
-      "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/51231031.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3612667"
     }
   ]
 }

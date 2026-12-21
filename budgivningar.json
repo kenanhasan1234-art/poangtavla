@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:42:07.557524+00:00",
+  "updated_at": "2026-12-21T09:45:23.345414+00:00",
   "budgivningar": [
     {
       "adress": "Widells väg 5",
@@ -7,6 +7,13 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/51298295.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2988370"
+    },
+    {
+      "adress": "Norrbäcksgatan 41",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51277560.jpg",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3153670"
     },
     {
       "adress": "Clematisgatan 8",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:54:26.750617+00:00",
+  "updated_at": "2026-12-22T08:34:50.555758+00:00",
   "budgivningar": [
     {
       "adress": "Widells väg 5",
@@ -14,6 +14,13 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/51277560.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3153670"
+    },
+    {
+      "adress": "Clematisgatan 8",
+      "omrade": "",
+      "aktuelltBud": "",
+      "bild": "https://media.fastighetsbyran.se/51182783.png",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3279985"
     },
     {
       "adress": "Von lingens väg 41",

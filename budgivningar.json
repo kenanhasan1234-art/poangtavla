@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:53:06.372309+00:00",
+  "updated_at": "2026-12-29T00:06:52.971187+00:00",
   "budgivningar": [
     {
       "adress": "Norrbäcksgatan 41",
@@ -28,13 +28,6 @@
       "aktuelltBud": "",
       "bild": "https://media.fastighetsbyran.se/50866021.jpg",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3584329"
-    },
-    {
-      "adress": "Norrbäcksgatan 5",
-      "omrade": "",
-      "aktuelltBud": "",
-      "bild": "https://media.fastighetsbyran.se/51281132.jpg",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3612794"
     }
   ]
 }
